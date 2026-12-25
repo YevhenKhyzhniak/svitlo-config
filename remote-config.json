@@ -1,12 +1,6 @@
 {
   "off": [],
-  "notices": [
-    {
-      "uk": "Запоріжжя, 24 грудня: для правого берега Дніпровського району та Запорізького району окремий графік, дивіться на zoe.com.ua. Тут показано загальний",
-      "en": "Zaporizhzhia, 24 December: the right bank of Dniprovskyi district and Zaporizhzhia district have a separate schedule, see zoe.com.ua. The general one is shown here",
-      "regions": ["zaporizhzhia"]
-    }
-  ],
+  "notices": [],
   "fixes": [
     {
       "source": "zhytomyr.outages",
