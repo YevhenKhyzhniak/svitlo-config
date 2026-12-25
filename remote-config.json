@@ -12,6 +12,11 @@
       "source": "zaporizhzhia",
       "find": "<h2>[^<]*(?:правобережн|ПРАВОБЕРЕЖН)[^<]*</h2>",
       "replace": "<h2></h2>"
+    },
+    {
+      "source": "mykolaiv",
+      "find": "\"POSSIBLE_OUTAGE\"",
+      "replace": "\"PROBABLY_OFF\""
     }
   ]
 }
