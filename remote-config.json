@@ -1,6 +1,12 @@
 {
   "off": [],
-  "notices": [],
+  "notices": [
+    {
+      "uk": "ДТЕК: у Києві та області екстрені відключення, графіки не діють. Вибір адреси й оновлення можуть не працювати",
+      "en": "DTEK: emergency shutdowns in Kyiv and Kyiv region, schedules are not in effect. Choosing an address and updates may not work",
+      "regions": ["kyiv", "kyivOblast"]
+    }
+  ],
   "fixes": [
     {
       "source": "zhytomyr.outages",
