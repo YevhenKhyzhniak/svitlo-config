@@ -1,6 +1,12 @@
 {
   "off": [],
-  "notices": [],
+  "notices": [
+    {
+      "uk": "Закарпаттяобленерго обмежило доступ до даних на своєму сайті: вибір адреси може не працювати, а поточні відключення — не показуватися. Перевіряйте на zakarpat.energy",
+      "en": "Zakarpattiaoblenergo has restricted access to its site's data: choosing an address may not work and current outages may not show. Check zakarpat.energy",
+      "regions": ["zakarpattia"]
+    }
+  ],
   "fixes": [
     {
       "source": "zhytomyr.outages",
